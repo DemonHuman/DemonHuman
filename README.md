@@ -64,18 +64,18 @@
 
 ---
 
-### 🏆 Trophées & Activité
+### 🏆 Activité & Statistiques Clés
 
 <p align="center">
-  <img src="https://github-profile-trophy-fork-two.vercel.app/?username=DemonHuman&theme=radical&no-frame=true&row=1&column=7" alt="Trophées" />
+  <img src="https://img.shields.io/github/followers/DemonHuman?label=Followers&style=for-the-badge&logo=github&color=6C5CE7" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/DemonHuman?label=Stars%20Totales&style=for-the-badge&logo=github&color=00B894" alt="Stars" />
+  <img src="https://img.shields.io/github/last-commit/DemonHuman/ZestFlix?label=Dernier%20Commit&style=for-the-badge&logo=git&color=0984E3" alt="Dernier commit" />
+  <img src="https://img.shields.io/github/repo-size/DemonHuman/ZestFlix?label=Taille%20ZestFlix&style=for-the-badge&logo=github&color=FDCB6E" alt="Taille dépôt" />
 </p>
 
 <p align="center">
-   <img src="https://github-stats-extended.vercel.app/api?username=DemonHuman&show_icons=true&theme=radical&hide_border=true&locale=fr" alt="Graphique d'activité" />
-</p>
-
----
-
-<p align="center">
-  <i>« Le code est mon royaume, chaque ligne une bataille, chaque bug vaincu une victoire. »</i>
+  <img src="https://img.shields.io/badge/🔥%20Série%20actuelle-1%20jour-FF6B6B?style=flat-square" alt="Série" />
+  <img src="https://img.shields.io/badge/📦%20Contributions%20totales-60-6C5CE7?style=flat-square" alt="Contributions" />
+  <img src="https://img.shields.io/badge/💻%20Langage%20principal-TypeScript%20(95%25)-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Langage principal" />
+  <img src="https://img.shields.io/badge/🎯%20Focus-ZestFlix%20Streaming-00B894?style=flat-square" alt="Focus" />
 </p>
