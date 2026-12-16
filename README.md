@@ -71,7 +71,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DemonHuman&theme=redical&hide_border=true&locale=fr" alt="Graphique d'activité" />
+   <img src="https://github-stats-extended.vercel.app/api?username=DemonHuman&show_icons=true&theme=radical&hide_border=true&locale=fr" alt="Graphique d'activité" />
 </p>
 
 ---
