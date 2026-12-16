@@ -67,7 +67,7 @@
 ### 🏆 Trophées & Activité
 
 <p align="center">
-  <img src="https://github-profile-trophy.nixrajput.com/?username=DemonHuman&theme=radical&no-frame=true&row=1&column=7" alt="Trophées" />
+  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=DemonHuman&theme=radical&no-frame=true&row=1&column=7" alt="Trophées" />
 </p>
 
 <p align="center">
