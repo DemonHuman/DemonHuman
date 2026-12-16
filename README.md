@@ -3,7 +3,7 @@
   <img src="https://vercel.app" width="100%" alt="Bannière DemonHuman - ZestFlix" />
 </p>
 
-<!-- Texte animé (ajusté sans doublon de pseudo) -->
+<!-- Texte animé -->
 <p align="center">
   <img src="https://herokuapp.com." alt="Typing SVG" />
 </p>
