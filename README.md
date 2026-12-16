@@ -79,3 +79,9 @@
   <img src="https://img.shields.io/badge/💻%20Langage%20principal-TypeScript%20(95%25)-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Langage principal" />
   <img src="https://img.shields.io/badge/🎯%20Focus-ZestFlix%20Streaming-00B894?style=flat-square" alt="Focus" />
 </p>
+
+---
+
+<p align="center">
+  <i>« Le code est mon royaume, chaque ligne une bataille, chaque bug vaincu une victoire. »</i>
+</p>
