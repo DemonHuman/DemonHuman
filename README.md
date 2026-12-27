@@ -1,54 +1,61 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:E50914&height=260&section=header&text=DemonHuman&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Développeur%20solo%20%7C%20Créateur%20de%20ZestFlix&descAlignY=68&descSize=22" width="100%" alt="DemonHuman, créateur de ZestFlix" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=220&section=header&text=Samy&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DemonHuman%20%7C%20D%C3%A9veloppeur%20solo&descAlignY=60&descSize=20" width="100%" alt="Samy, alias DemonHuman, développeur solo" />
 
 </div>
 
-## 🍿 À l'affiche
+## 👋 À propos
 
-<table>
-  <tr>
-    <td width="25%" align="center" valign="top">
-      <h1>📱</h1>
-      <b><a href="https://github.com/DemonHuman/ZestFlix">ZestFlix App</a></b><br/>
-      <sub>Flutter, Windows + Android<br/>Watch Party en direct<br/>Basée sur <a href="https://github.com/cineva-stream/Cineva">Cineva</a></sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <h1>🎬</h1>
-      <b><a href="https://zestflix-bay.vercel.app">ZestFlix Web</a></b><br/>
-      <sub>Next.js, Tailwind CSS<br/>Films et séries en français</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <h1>🖥️</h1>
-      <b><a href="https://github.com/DemonHuman/zestflix-app">ZestFlix Desktop</a></b><br/>
-      <sub>Application Windows</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <h1>🧠</h1>
-      <b>Zculture</b><br/>
-      <sub>Mini-jeu web multijoueur</sub>
-    </td>
-  </tr>
-</table>
+Je suis développeur solo, basé à Lyon. Je construis **ZestFlix**, une plateforme de streaming en français, déclinée sur le web, mobile et bureau.
 
-## 🎭 Distribution
+- 🔭 En ce moment : ZestFlix et sa Watch Party
+- 🎮 À côté : Zculture, un mini-jeu web multijoueur
+- 🧠 Ma méthode : apprendre en construisant
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-141414?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-141414?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-141414?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-141414?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Prisma-141414?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Supabase-141414?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Flutter-141414?style=for-the-badge&logo=flutter&logoColor=54C5F8" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Electron-141414?style=for-the-badge&logo=electron&logoColor=9FEAF9" alt="Electron" />
-  <img src="https://img.shields.io/badge/Vercel-141414?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+## 🚀 Projets
 
-## 📊 Box-office
+### 🌐 ZestFlix Web
+Le site de films et séries en français.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DemonHuman&locale=fr&hide_border=true&background=000000&ring=E50914&fire=E50914&currStreakLabel=E50914&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=CCCCCC&dates=888888" alt="Statistiques GitHub" />
-</p>
+- Interface au format 16:9 avec bandes-annonces
+- Next.js (App Router), Tailwind CSS, déployé sur Vercel
+- **[Voir le site](https://zestflix-bay.vercel.app)**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E50914,100:000000&height=4&section=footer" width="100%" alt="" />
+### 📱 ZestFlix App
+L'application Windows et Android.
+
+- Watch Party avec lecture synchronisée et chat en temps réel
+- Flutter, Riverpod, Supabase Realtime
+- **[Voir le code](https://github.com/DemonHuman/ZestFlix)**
+
+### 🖥️ ZestFlix Desktop
+Le client Windows.
+
+- **[Voir le code](https://github.com/DemonHuman/zestflix-app)**
+
+### 🧩 Zculture
+Un mini-jeu web multijoueur.
+
+## 🛠️ Stack
+
+| Domaine | Technologies |
+| :--- | :--- |
+| **Web** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Données** | ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **Mobile et bureau** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) |
+| **Outils** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+
+## 📈 GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=DemonHuman&locale=fr&theme=dark&hide_border=true" alt="Série de contributions" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DemonHuman&theme=github_dark" width="100%" alt="Activité GitHub" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DemonHuman&theme=github_dark" alt="Langages par dépôt" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DemonHuman&theme=github_dark" alt="Statistiques" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" width="100%" alt="" />
+
+</div>
